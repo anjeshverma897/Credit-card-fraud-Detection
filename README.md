@@ -196,10 +196,3 @@ If you found this project helpful, consider giving it a ⭐ on GitHub!
 
 ```
 
-### Before pushing to GitHub:
-- Replace `your-username` with your GitHub username.
-- Add your dashboard screenshots to the `images/` folder (e.g., `dashboard.png`, `prediction.png`).
-- Update the evaluation metrics with your model's actual results.
-- Ensure `requirements.txt` lists all dependencies used by the project.
-
-This README is polished and suitable for both GitHub and showcasing the project on your resume.
